@@ -1,0 +1,7 @@
+{
+  "name": "k8s-infra-lab",
+  "build": { "dockerfile": "Dockerfile" },
+  "postCreateCommand": "pip install --no-cache-dir ansible && ansible-galaxy collection install kubernetes.core",
+  "features": {},
+  "customizations": { "vscode": { "extensions": ["ms-kubernetes-tools.vscode-kubernetes-tools","redhat.vscode-yaml"] } }
+}
